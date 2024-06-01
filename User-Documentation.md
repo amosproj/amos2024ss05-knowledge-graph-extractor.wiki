@@ -1,4 +1,4 @@
-# Knowledge Graph Extractor - User Documentation
+# Knowledge Graph Extractor
 
 ## Product Overview
 A lot of documented knowledge are available, but finding the time to read and comprehend all of it can be challenging. Our tool offers a solution by allowing users to upload documents and automatically generate knowledge graphs with only a button. These graphs visually represent the core concepts and their relationships as mentioned in the document.
