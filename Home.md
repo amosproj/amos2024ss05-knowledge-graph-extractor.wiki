@@ -1,9 +1,5 @@
 # Knowledge Graph Masters (AMOS SS 2024)
 
-![AMOS_Banner](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/assets/75223225/ea785a68-b484-43a0-ad36-fe79fbb47943)
-
-**Project Mission:** Create an MVP for knowledge graph generation to visualize clusters of information and their links. Include a basic search function to query information.
-
 ## Navigation
 
 - [Overview](#overview)
@@ -42,7 +38,7 @@
     - Install the development requirements
     - Build the Docker image and run the container
 
-*For detailed instructions, see the [Getting Started Guide](docs/Getting-Started.md).*
+*For detailed instructions, see the [Getting Started Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Getting-Started-%F0%9F%8F%81).*
 
 ## Shortcuts 🔑
 
@@ -52,7 +48,7 @@
 - Run backend tests: `make backend-tests`
 - Show help: `make help`
 
-*For detailed instructions, see the [Shortcuts Guide](docs/Shortcuts.md).*
+*For detailed instructions, see the [Shortcuts Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Shortcuts-%F0%9F%94%91).*
 
 ## Product Overview
 
@@ -70,4 +66,4 @@ Visual tool to generate knowledge graphs from documents, showing core concepts a
 
 - Click the “Generate Graph” button to create a knowledge graph from the uploaded document.
 
-*For detailed instructions, see the [Uploading a PDF Guide](docs/Uploading-a-PDF.md) and [Generating a Knowledge Graph Guide](docs/Generating-a-Knowledge-Graph.md).*
+*For details see the [User-Documentation](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/User-Documentation)
