@@ -1,4 +1,3 @@
-# Shortcuts 🔑
 
 > [!TIP]
 > This project includes several shortcuts to streamline the development process.
