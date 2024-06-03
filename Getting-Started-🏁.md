@@ -44,7 +44,7 @@ source venv/bin/activate
 pip install -r Project/backend/codebase/requirements.txt
 ```
 
-### Build the image and run the container:
+### Build the image and run the Container:
 
 - If buildkit is not enabled, enable it and build the image:
 
@@ -75,9 +75,9 @@ npm install
 ```bash
 npm run dev
 ```
-
+--- 
 > [!NOTE]
-> Alternatively you can use the Makefile to run the container and the frontend server form the ```Project directory```:
+> Alternatively, you can use the Makefile to run the Container and the frontend server from the ```Project directory```:
 -  Start the Container and the Frontend Server:
  ```bash
     make build-dev
@@ -90,6 +90,7 @@ Only start the Container:
 ```bash
 make backend-build-dev
 ```
+*For detailed instructions, see the [Getting Started Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Getting-Started-%F0%9F%8F%81).*
 
 
 > You can now access the application at [http://localhost:8000](http://localhost:8000. The development environment allows for immediate reflection of code changes.
