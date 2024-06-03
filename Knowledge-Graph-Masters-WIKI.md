@@ -5,7 +5,7 @@
 - [Features 🚀](#features-🚀)
 - [Included Packages and Tools 🛠️](#included-packages-and-tools-🛠️)
 - [Requirements 📋](#requirements-📋)
-- [Getting Started 🏁](#getting-started-🏁)
+- [Getting Started 🏁](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Deploy-the-Application#getting-started)
 - [Initial Setup ⚙️](#initial-setup-⚙️)
 - [Shortcuts 🔑](#shortcuts-🔑)
 - [Product Overview](#product-overview)
