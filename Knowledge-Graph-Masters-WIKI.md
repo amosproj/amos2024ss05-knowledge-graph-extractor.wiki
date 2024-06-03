@@ -38,7 +38,7 @@
     - Install the development requirements
     - Build the Docker image and run the container
 
-*For detailed instructions, see the [Getting Started Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Deploy-the-Application#getting-started-).*
+*For detailed instructions, see the [Getting Started Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Getting-Started-%F0%9F%8F%81).*
 
 ## Shortcuts
 
