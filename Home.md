@@ -9,19 +9,19 @@
 
 ## Overview
 
-### Features 🚀
+#### Features 🚀
 
 - Document upload (PDFs)
 - Knowledge Graph Creation from the uploaded document
 - Graph Data with nodes & edges for visualization
 
-### Included Packages and Tools 🛠️
+#### Included Packages and Tools 🛠️
 
 - Pytest
 - Pytest Sugar
 - FastAPI
 
-### Requirements 📋
+#### Requirements 📋
 
 - Docker & Docker Compose
 - Python 3.11 or higher
@@ -66,4 +66,4 @@ Visual tool to generate knowledge graphs from documents, showing core concepts a
 
 - Click the “Generate Graph” button to create a knowledge graph from the uploaded document.
 
-*For details see the [User-Documentation](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/User-Documentation)
+* For details see the [User-Documentation](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/User-Documentation)
