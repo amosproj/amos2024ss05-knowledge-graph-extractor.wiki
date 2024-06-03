@@ -63,3 +63,5 @@ make build-dev
 ```
 
 > You can now access the application at [http://localhost:8000](http://localhost:8000). The development environment allows for immediate reflection of code changes.
+
+Next [Step](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Shortcuts-%F0%9F%94%91)
