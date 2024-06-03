@@ -1,54 +1,54 @@
-# Knowledge Graph Masters (AMOS SS 2024) 
+# Knowledge Graph Masters (AMOS SS 2024)
 
 ## Navigation
 
-- [Features 🚀](#features-🚀)
-- [Included Packages and Tools 🛠️](#included-packages-and-tools-🛠️)
-- [Requirements 📋](#requirements-📋)
-- [Getting Started 🏁](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Deploy-the-Application#getting-started)
-- [Initial Setup ⚙️](#initial-setup-⚙️)
-- [Shortcuts 🔑](#shortcuts-🔑)
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+- [Shortcuts](#shortcuts)
 - [Product Overview](#product-overview)
-- [Uploading a PDF](#uploading-a-pdf)
-- [Generating a Knowledge Graph](#generating-a-knowledge-graph)
 
-## Features 🚀
+## Overview
 
-- **Document upload (PDFs)**
-- **Knowledge Graph Creation** from the uploaded document.
-- **Graph Data** with nodes & edges for visualization.
+### Features
 
-## Included Packages and Tools 🛠️
+- Document upload (PDFs)
+- Knowledge Graph Creation from the uploaded document
+- Graph Data with nodes & edges for visualization
 
-- **Pytest**
-- **Pytest Sugar**
-- **FastAPI**
+### Included Packages and Tools
 
-## Requirements 📋
+- Pytest
+- Pytest Sugar
+- FastAPI
+
+### Requirements
 
 - Docker & Docker Compose
 - Python 3.11 or higher
 - Make (optional for shortcuts)
 
-## Getting Started 🏁
+## Getting Started  🚀
 
-1. Clone the repository
-2. Change directory into the project
-3. Copy the `.env.example` file to `.env`
+1. **Setup:**
+    - Clone the repository and change into the project directory
+    - Copy the `.env.example` file to `.env` and update the values as needed
 
-## Initial Setup ⚙️
+2. **Run the application:**
+    - Create and activate a virtual environment
+    - Install the development requirements
+    - Build the Docker image and run the container
 
-- Create and activate a virtual environment
-- Install development requirements
-- Build the image and run the container
+*For detailed instructions, see the [Getting Started Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Deploy-the-Application#getting-started-).*
 
-## Shortcuts 🔑
+## Shortcuts
 
 - Build and run the development environment: `make build-dev`
 - Stop the development environment: `make stop-dev`
 - Start components separately: `make frontend-build-dev` or `make backend-build-dev`
 - Run backend tests: `make backend-tests`
 - Show help: `make help`
+
+*For detailed instructions, see the [Shortcut Guide](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Deploy-the-Application#shortcuts-).*
 
 ## Product Overview
 
@@ -58,10 +58,10 @@ Visual tool to generate knowledge graphs from documents, showing core concepts a
 
 - PDF
 
-## Uploading a PDF
+### Uploading a PDF
 
 - Drag and drop the document or click the "Browse" button to select the document from your computer.
 
-## Generating a Knowledge Graph
+### Generating a Knowledge Graph
 
 - Click the “Generate Graph” button to create a knowledge graph from the uploaded document.
