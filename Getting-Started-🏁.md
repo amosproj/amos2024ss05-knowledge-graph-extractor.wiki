@@ -36,7 +36,7 @@ python -m venv venv
 source venv/bin/activate
 ```
 
-1. **Install the development requirements specific to your IDE for enhanced functionality and support:**
+3. **Install the development requirements specific to your IDE for enhanced functionality and support:**
 
 ```bash
 pip install -r Project/backend/codebase/requirements.txt
@@ -62,6 +62,7 @@ docker-compose -f Project/backend/docker-compose.yml up --build -d
 make build-dev
 ```
 
-> You can now access the application at [http://localhost:8000](http://localhost:8000). The development environment allows for immediate reflection of code changes.
+> [!NOTE]
+> You can now access the application at [http://localhost:8080](http://localhost:8080). The development environment allows for immediate reflection of code changes.
 
-Next [Step](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Shortcuts-%F0%9F%94%91)
+Next [Step](shortcuts.md)
