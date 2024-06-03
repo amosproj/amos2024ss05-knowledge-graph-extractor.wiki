@@ -3,8 +3,8 @@
 ## Navigation
 
 - [Overview](#overview)
-- [Getting Started 🏁](#getting-started-🏁)
-- [Shortcuts 🔑](#shortcuts-🔑)
+- [Getting Started 🏁](#getting-started-)
+- [Shortcuts 🔑](#shortcuts-)
 - [Product Overview](#product-overview)
 
 ## Overview
