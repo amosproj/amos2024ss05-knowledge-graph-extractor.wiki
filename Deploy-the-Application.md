@@ -1,4 +1,4 @@
-## Getting Started 🏁
+# Getting Started 🏁
 
 1. **Clone the repository:**
 
@@ -64,7 +64,7 @@ make build-dev
 
 > You can now access the application at [http://localhost:8000](http://localhost:8000). The development environment allows for immediate reflection of code changes.
 
-## Shortcuts 🔑
+# Shortcuts 🔑
 
 This project includes several shortcuts to streamline the development process:
 
