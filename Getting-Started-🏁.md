@@ -21,6 +21,8 @@ cp Project/backend/.env.example Project/backend/.env
 ---
 
 ## Initial Setup ⚙️
+> [!IMPORTANT]
+> Ensure you have Docker and Python 3.11 or higher installed before proceeding with the setup.
 
 ### Development Prerequisites
 
@@ -42,7 +44,7 @@ source venv/bin/activate
 pip install -r Project/backend/codebase/requirements.txt
 ```
 
-4. **Build the image and run the container:**
+### Build the image and run the container:
 
 - If buildkit is not enabled, enable it and build the image:
 
@@ -55,14 +57,40 @@ DOCKER_BUILDKIT=1 COMPOSE_DOCKER_CLI_BUILD=1 docker-compose -f Project/backend/d
 ```bash
 docker-compose -f Project/backend/docker-compose.yml up --build -d
 ```
-
-- Or, use the shortcut:
+### Start Frontend server: 
+1. Navigate to the frontend directory:
 
 ```bash
-make build-dev
+cd Project/frontend
+```
+
+2. Install the frontend dependencies:
+
+```bash
+npm install 
+```
+
+3. Build the frontend:
+
+```bash
+npm run dev
 ```
 
 > [!NOTE]
-> You can now access the application at [http://localhost:8080](http://localhost:8080). The development environment allows for immediate reflection of code changes.
+> Alternatively you can use the Makefile to run the container and the frontend server form the ```Project directory```:
+-  Start the Container and the Frontend Server:
+ ```bash
+    make build-dev
+```
+Only start the Frontend Server:
+```bash
+make frontend-build-dev
+```
+Only start the Container:
+```bash
+make backend-build-dev
+```
 
-Next [Step](shortcuts.md)
+
+> You can now access the application at [http://localhost:8000](http://localhost:8000. The development environment allows for immediate reflection of code changes.
+
