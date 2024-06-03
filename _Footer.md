@@ -1,0 +1,1 @@
+Next [Step](https://github.com/amosproj/amos2024ss05-knowledge-graph-extractor/wiki/Shortcuts-%F0%9F%94%91)
