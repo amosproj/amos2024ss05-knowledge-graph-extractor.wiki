@@ -19,5 +19,27 @@ Once the upload is complete:
 
 * **Generate the Graph:** Click on the “Generate Graph” button. The system will process the document and create a knowledge graph highlighting the key concepts and their relationships.
 
+## Keywords
+
+* **Keywords Generation:** Keywords will be generated on the left side and are clickable. They will show the most relevant keywords for that particular document.
+
+## Searching for Specific Words
+
+* **Search Functionality**: User can search for specific words in the search box. The results will display the nodes that are relevant to the searched keyword, along with the similarity value for each result.
+
+## Topics
+
+* **Topic Visualization:** User can make use of Topics to view the topics to which the nodes belong, using a color code for each topic. The topic information can also be viewed when hovering over the nodes.
+
+## Node Information
+
+* **Page Numbers:** Page numbers to which the node belongs are available when hovering over the node.
+
+## Layout and Physics Options
+
+* **Graph Control:** User can also use different layout and physics options to control the position of different graph types.
+
+
+
 
 
