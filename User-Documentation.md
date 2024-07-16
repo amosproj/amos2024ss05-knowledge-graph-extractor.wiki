@@ -21,7 +21,7 @@ Once the upload is complete:
 
 ## Keywords
 
-* **Keywords Generation:** Keywords will be generated on the left side and are clickable. They will show the most relevant keywords for that particular document.
+* **Keywords Generation:** The most relevant keywords for that particular document will be generated and shown on the left panel. They are clickable.
 
 ## Searching for Specific Words
 
@@ -29,7 +29,7 @@ Once the upload is complete:
 
 ## Topics
 
-* **Topic Visualization:** User can make use of Topics to view the topics to which the nodes belong, using a color code for each topic. The topic information can also be viewed when hovering over the nodes.
+* **Topic Visualization:** User can make use of Topics panel to view the topics to which the nodes belong using color code for each topic. The topic information can also be viewed when hovering over the nodes.
 
 ## Node Information
 
