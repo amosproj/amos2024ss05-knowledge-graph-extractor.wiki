@@ -1,1 +1,0 @@
-*  Keywords Generation: Keywords will be generated on the left side and are clickable. Clicking on a keyword will show the most relevant keywords for that particular document.
