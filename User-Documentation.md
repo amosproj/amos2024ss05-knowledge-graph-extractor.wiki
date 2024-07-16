@@ -33,7 +33,7 @@ Once the upload is complete:
 
 ## Node Information
 
-* **Page Numbers:** Page numbers to which the node belongs are available when hovering over the node.
+* **Page Numbers:** Page numbers to which the node belongs are shown when hovering over the node.
 
 ## Layout and Physics Options
 
