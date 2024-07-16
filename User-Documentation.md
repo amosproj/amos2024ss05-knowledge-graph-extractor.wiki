@@ -6,8 +6,8 @@ A lot of documented knowledge are available, but finding the time to read and co
 ### Supported Document Formats
 For now it is only possible to upload PDF Documents.
 
-## Uploading a PDF
-To upload a PDF document:
+## Uploading a File (.pdf, .pptx, .docs, .txt, .json)
+To upload a document:
 
 * **Drag and Drop:** Simply drag and drop the desired document from your computer into the designated area on the page.
 
