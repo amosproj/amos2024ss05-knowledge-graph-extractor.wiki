@@ -29,7 +29,7 @@ Once the upload is complete:
 
 ## Topics
 
-* **Topic Visualization:** User can make use of Topics panel to view the topics to which the nodes belong. Each topic will have different color codes. The topic information can also be viewed when hovering over the nodes.
+* **Topic Visualization:** Users can utilize the Topics panel to see the topics associated with each node, with each topic represented by a unique color code. Additionally, hovering over the nodes will display their respective topic information.
 
 ## Node Information
 
